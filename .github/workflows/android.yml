@@ -20,7 +20,7 @@ jobs:
 
       - name: Build APK
         run: |
-          unzip BrawlLoaderAndroid.zip
+          unzip BrawlLoaderAndroid_transfer_2026-12-13_130543.zip
           cd BrawlLoaderAndroid
           gradle assembleDebug
 
